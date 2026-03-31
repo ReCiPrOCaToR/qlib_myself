@@ -1,0 +1,38 @@
+{
+  "alpaca": {
+    "api_key": "PK7TKQ3G76L6HY2QBBSZU7DKJU",
+    "secret_key": "HdhU8zYKFCduCEwRxmWgEA34SCjdhLEB6d5WCRj9hpDN",
+    "paper": true
+  },
+  "symbols": [
+    "SPY", "QQQ", "IWM", "DIA",
+    "XLK", "XLF", "XLE", "XLV", "XLI", "XLC",
+    "EFA", "EEM",
+    "TLT", "IEF",
+    "GLD", "SLV", "VNQ",
+    "AAPL", "MSFT", "NVDA", "AMZN", "GOOGL", "META", "TSLA", "JPM"
+  ],
+  "strategy": {
+    "benchmark": "SPY",
+    "max_assets": 10,
+    "max_weight_per_asset": 0.15,
+    "target_portfolio_vol": 0.15,
+    "dd_kill_switch": 0.10,
+    "cooldown_days": 5,
+    "ml_signal_weight": 0.60,
+    "momentum_signal_weight": 0.25,
+    "reversion_signal_weight": 0.15,
+    "data_lookback_days": 400,
+    "min_turnover_to_trade": 0.05
+  },
+  "rebalance": {
+    "base_frequency": "weekly",
+    "high_vol_threshold": 0.25,
+    "emergency_dd_threshold": 0.05
+  },
+  "ml_model": {
+    "model_dir": "d:/My_Cursor_Project/qlib/examples/personal_quant_tool/ml_models",
+    "retrain_interval_days": 7
+  },
+  "output_dir": "d:/My_Cursor_Project/qlib/examples/personal_quant_tool/alpaca_output"
+}

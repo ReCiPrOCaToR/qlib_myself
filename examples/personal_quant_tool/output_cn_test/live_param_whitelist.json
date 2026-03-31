@@ -1,0 +1,31 @@
+{
+  "selected": [
+    {
+      "params": {
+        "target_portfolio_vol": 0.12,
+        "dd_kill_switch": 0.12,
+        "strategy_blend": [
+          0.6,
+          0.4
+        ],
+        "max_assets": 5
+      },
+      "score": 0.307378260632334,
+      "metrics": {
+        "total_return": 0.19702244974979521,
+        "cagr": 0.027032840973551853,
+        "annual_vol": 0.08169311729819563,
+        "sharpe": 0.3673893646867569,
+        "max_drawdown": -0.1200222081088459,
+        "win_rate": 0.1288993525603296
+      }
+    }
+  ],
+  "rules": {
+    "top_pct": 0.2,
+    "min_sharpe": 0.3,
+    "max_drawdown_limit": -0.2
+  },
+  "selected_count": 1,
+  "total_trials": 54
+}

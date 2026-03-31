@@ -1,0 +1,68 @@
+{
+  "timestamp": "2026-03-31T09:09:09",
+  "status": "executed",
+  "should_rebalance": true,
+  "rebalance_reason": "weekly_schedule (vol=15.09%, regime=normal)",
+  "account": {
+    "equity": 100000.0,
+    "cash": 100000.0,
+    "buying_power": 200000.0,
+    "portfolio_value": 100000.0,
+    "long_market_value": 0.0,
+    "short_market_value": 0.0,
+    "day_trade_count": 0,
+    "status": "AccountStatus.ACTIVE",
+    "currency": "USD"
+  },
+  "top_scores": {
+    "XLE": 0.4182453465292568,
+    "GOOGL": 0.16688060515176958,
+    "XLI": 0.1529493673062252,
+    "EEM": 0.14809794086952938,
+    "SLV": 0.12344698531844289,
+    "IWM": 0.11403981426530582,
+    "IEF": 0.0595214176913465,
+    "QQQ": 0.0473349299209924,
+    "EFA": 0.0388700613729617,
+    "NVDA": 0.029366059994004906
+  },
+  "target_weights": {
+    "TLT": 0.16666666666666666,
+    "IEF": 0.16666666666666666,
+    "GLD": 0.16666666666666666
+  },
+  "turnover": 0.5,
+  "trades": [
+    {
+      "timestamp": "2026-03-31T09:09:18",
+      "symbol": "TLT",
+      "side": "OrderSide.BUY",
+      "notional": 16666.67,
+      "order_id": "eb921f54-354d-4a7a-9560-41823de385c5",
+      "type": "OrderType.MARKET",
+      "status": "OrderStatus.ACCEPTED",
+      "submitted_at": "2026-03-31 01:09:18.642003+00:00"
+    },
+    {
+      "timestamp": "2026-03-31T09:09:18",
+      "symbol": "GLD",
+      "side": "OrderSide.BUY",
+      "notional": 16666.67,
+      "order_id": "5f77015a-d168-4585-8e65-15debdb57603",
+      "type": "OrderType.MARKET",
+      "status": "OrderStatus.ACCEPTED",
+      "submitted_at": "2026-03-31 01:09:18.898621+00:00"
+    },
+    {
+      "timestamp": "2026-03-31T09:09:18",
+      "symbol": "IEF",
+      "side": "OrderSide.BUY",
+      "notional": 16666.67,
+      "order_id": "8eca0a10-b9e2-4f97-bf77-e5bd5c439c6f",
+      "type": "OrderType.MARKET",
+      "status": "OrderStatus.ACCEPTED",
+      "submitted_at": "2026-03-31 01:09:19.152049+00:00"
+    }
+  ],
+  "trade_count": 3
+}

@@ -1,0 +1,79 @@
+{
+  "benchmark": "SZ000001",
+  "rebalance_freq": "M",
+  "lookbacks": [
+    20,
+    60,
+    120
+  ],
+  "lookback_weights": [
+    0.5,
+    0.3,
+    0.2
+  ],
+  "min_momentum_score": 0.0,
+  "max_assets": 8,
+  "max_weight_per_asset": 0.35,
+  "target_portfolio_vol": 0.18,
+  "max_daily_turnover": 0.6,
+  "market_sma_days": 200,
+  "asset_sma_days": 200,
+  "dd_kill_switch": 0.12,
+  "cooldown_days": 10,
+  "fee_rate": 0.0005,
+  "slippage_rate": 0.0005,
+  "initial_cash": 100000,
+  "strategy_blend": [
+    0.7,
+    0.3
+  ],
+  "reversion_lookback": 5,
+  "min_reversion_score": 0.0,
+  "max_daily_loss_stop": 0.03,
+  "consecutive_loss_limit": 3,
+  "de_risk_factor": 0.5,
+  "walkforward": {
+    "train_years": 3,
+    "test_years": 1,
+    "step_years": 1
+  },
+  "stability": {
+    "heatmap_x_param": "target_portfolio_vol",
+    "heatmap_y_param": "dd_kill_switch",
+    "whitelist": {
+      "min_sharpe": 0.3,
+      "max_drawdown_limit": -0.2,
+      "top_pct": 0.2
+    }
+  },
+  "param_grid": {
+    "target_portfolio_vol": [
+      0.12,
+      0.15,
+      0.18
+    ],
+    "dd_kill_switch": [
+      0.08,
+      0.12
+    ],
+    "strategy_blend": [
+      [
+        0.8,
+        0.2
+      ],
+      [
+        0.7,
+        0.3
+      ],
+      [
+        0.6,
+        0.4
+      ]
+    ],
+    "max_assets": [
+      3,
+      5,
+      8
+    ]
+  }
+}

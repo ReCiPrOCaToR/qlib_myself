@@ -1,0 +1,1101 @@
+{
+  "best_cfg_updates": {
+    "target_portfolio_vol": 0.12,
+    "dd_kill_switch": 0.12,
+    "strategy_blend": [
+      0.6,
+      0.4
+    ],
+    "max_assets": 5
+  },
+  "best_metrics": {
+    "total_return": 0.19702244974979521,
+    "cagr": 0.027032840973551853,
+    "annual_vol": 0.08169311729819563,
+    "sharpe": 0.3673893646867569,
+    "max_drawdown": -0.1200222081088459,
+    "win_rate": 0.1288993525603296
+  },
+  "trials": [
+    {
+      "params": {
+        "target_portfolio_vol": 0.12,
+        "dd_kill_switch": 0.12,
+        "strategy_blend": [
+          0.6,
+          0.4
+        ],
+        "max_assets": 5
+      },
+      "score": 0.307378260632334,
+      "metrics": {
+        "total_return": 0.19702244974979521,
+        "cagr": 0.027032840973551853,
+        "annual_vol": 0.08169311729819563,
+        "sharpe": 0.3673893646867569,
+        "max_drawdown": -0.1200222081088459,
+        "win_rate": 0.1288993525603296
+      }
+    },
+    {
+      "params": {
+        "target_portfolio_vol": 0.12,
+        "dd_kill_switch": 0.12,
+        "strategy_blend": [
+          0.6,
+          0.4
+        ],
+        "max_assets": 3
+      },
+      "score": 0.2394315656097596,
+      "metrics": {
+        "total_return": 0.14856552534293255,
+        "cagr": 0.02075721364246763,
+        "annual_vol": 0.07899703982497691,
+        "sharpe": 0.2995513298311599,
+        "max_drawdown": -0.12023952844280061,
+        "win_rate": 0.16303708063566805
+      }
+    },
+    {
+      "params": {
+        "target_portfolio_vol": 0.12,
+        "dd_kill_switch": 0.12,
+        "strategy_blend": [
+          0.7,
+          0.3
+        ],
+        "max_assets": 3
+      },
+      "score": 0.21507764266223173,
+      "metrics": {
+        "total_return": 0.13176001479089927,
+        "cagr": 0.018528020564038794,
+        "annual_vol": 0.07735959255166305,
+        "sharpe": 0.27597884293730685,
+        "max_drawdown": -0.12180240055015024,
+        "win_rate": 0.1547969393761036
+      }
+    },
+    {
+      "params": {
+        "target_portfolio_vol": 0.12,
+        "dd_kill_switch": 0.12,
+        "strategy_blend": [
+          0.8,
+          0.2
+        ],
+        "max_assets": 3
+      },
+      "score": 0.19440067695704744,
+      "metrics": {
+        "total_return": 0.11772783201103532,
+        "cagr": 0.016644997717377708,
+        "annual_vol": 0.07602372248107142,
+        "sharpe": 0.25513902828506374,
+        "max_drawdown": -0.12147670265603261,
+        "win_rate": 0.1553855208946439
+      }
+    },
+    {
+      "params": {
+        "target_portfolio_vol": 0.12,
+        "dd_kill_switch": 0.12,
+        "strategy_blend": [
+          0.7,
+          0.3
+        ],
+        "max_assets": 5
+      },
+      "score": 0.13803063699866147,
+      "metrics": {
+        "total_return": 0.0731526400258029,
+        "cagr": 0.010526696549088443,
+        "annual_vol": 0.06273288765116848,
+        "sharpe": 0.19835952690657394,
+        "max_drawdown": -0.12065777981582493,
+        "win_rate": 0.08063566804002355
+      }
+    },
+    {
+      "params": {
+        "target_portfolio_vol": 0.12,
+        "dd_kill_switch": 0.12,
+        "strategy_blend": [
+          0.8,
+          0.2
+        ],
+        "max_assets": 5
+      },
+      "score": 0.13128881017081828,
+      "metrics": {
+        "total_return": 0.06912743884905859,
+        "cagr": 0.009963609194363565,
+        "annual_vol": 0.06170294424887704,
+        "sharpe": 0.19159882692728264,
+        "max_drawdown": -0.12062003351292871,
+        "win_rate": 0.08181283107710417
+      }
+    },
+    {
+      "params": {
+        "target_portfolio_vol": 0.15,
+        "dd_kill_switch": 0.12,
+        "strategy_blend": [
+          0.6,
+          0.4
+        ],
+        "max_assets": 3
+      },
+      "score": 0.09198079822644359,
+      "metrics": {
+        "total_return": 0.05473351421346728,
+        "cagr": 0.007935150436036098,
+        "annual_vol": 0.06488029913849794,
+        "sharpe": 0.15435292273458542,
+        "max_drawdown": -0.12474424901628367,
+        "win_rate": 0.07651559741024132
+      }
+    },
+    {
+      "params": {
+        "target_portfolio_vol": 0.12,
+        "dd_kill_switch": 0.08,
+        "strategy_blend": [
+          0.8,
+          0.2
+        ],
+        "max_assets": 8
+      },
+      "score": 0.07124101786661811,
+      "metrics": {
+        "total_return": 0.028810063683911258,
+        "cagr": 0.0042216701311377225,
+        "annual_vol": 0.04170215303580926,
+        "sharpe": 0.12206944675664276,
+        "max_drawdown": -0.10165685778004929,
+        "win_rate": 0.025897586815773983
+      }
+    },
+    {
+      "params": {
+        "target_portfolio_vol": 0.12,
+        "dd_kill_switch": 0.08,
+        "strategy_blend": [
+          0.7,
+          0.3
+        ],
+        "max_assets": 8
+      },
+      "score": 0.06852948199216338,
+      "metrics": {
+        "total_return": 0.02860779204277253,
+        "cagr": 0.004192383264581601,
+        "annual_vol": 0.04243956813978912,
+        "sharpe": 0.12001332669568945,
+        "max_drawdown": -0.10296768940705214,
+        "win_rate": 0.024720423778693348
+      }
+    },
+    {
+      "params": {
+        "target_portfolio_vol": 0.12,
+        "dd_kill_switch": 0.08,
+        "strategy_blend": [
+          0.6,
+          0.4
+        ],
+        "max_assets": 8
+      },
+      "score": 0.06452732142179392,
+      "metrics": {
+        "total_return": 0.028264697972880004,
+        "cagr": 0.0041426955316608005,
+        "annual_vol": 0.04280272703450208,
+        "sharpe": 0.11821474512466625,
+        "max_drawdown": -0.10737484740574466,
+        "win_rate": 0.025309005297233667
+      }
+    },
+    {
+      "params": {
+        "target_portfolio_vol": 0.15,
+        "dd_kill_switch": 0.12,
+        "strategy_blend": [
+          0.7,
+          0.3
+        ],
+        "max_assets": 3
+      },
+      "score": 0.05835733197455249,
+      "metrics": {
+        "total_return": 0.03920213319270438,
+        "cagr": 0.0057197780178253055,
+        "annual_vol": 0.06469126883402931,
+        "sharpe": 0.12060575926994326,
+        "max_drawdown": -0.12449685459078152,
+        "win_rate": 0.07710417892878163
+      }
+    },
+    {
+      "params": {
+        "target_portfolio_vol": 0.15,
+        "dd_kill_switch": 0.12,
+        "strategy_blend": [
+          0.8,
+          0.2
+        ],
+        "max_assets": 3
+      },
+      "score": 0.03433446199492049,
+      "metrics": {
+        "total_return": 0.027289788483676913,
+        "cagr": 0.0040014296197532495,
+        "annual_vol": 0.06353978293430186,
+        "sharpe": 0.094712575938004,
+        "max_drawdown": -0.12075622788616702,
+        "win_rate": 0.07710417892878163
+      }
+    },
+    {
+      "params": {
+        "target_portfolio_vol": 0.15,
+        "dd_kill_switch": 0.08,
+        "strategy_blend": [
+          0.8,
+          0.2
+        ],
+        "max_assets": 8
+      },
+      "score": 0.032543166736264104,
+      "metrics": {
+        "total_return": 0.02233889810049927,
+        "cagr": 0.003282270708947932,
+        "annual_vol": 0.04765901089024694,
+        "sharpe": 0.0929051836854549,
+        "max_drawdown": -0.1207240338983816,
+        "win_rate": 0.025897586815773983
+      }
+    },
+    {
+      "params": {
+        "target_portfolio_vol": 0.15,
+        "dd_kill_switch": 0.12,
+        "strategy_blend": [
+          0.8,
+          0.2
+        ],
+        "max_assets": 8
+      },
+      "score": 0.032543166736264104,
+      "metrics": {
+        "total_return": 0.02233889810049927,
+        "cagr": 0.003282270708947932,
+        "annual_vol": 0.04765901089024694,
+        "sharpe": 0.0929051836854549,
+        "max_drawdown": -0.1207240338983816,
+        "win_rate": 0.025897586815773983
+      }
+    },
+    {
+      "params": {
+        "target_portfolio_vol": 0.15,
+        "dd_kill_switch": 0.08,
+        "strategy_blend": [
+          0.7,
+          0.3
+        ],
+        "max_assets": 8
+      },
+      "score": 0.030905854722857395,
+      "metrics": {
+        "total_return": 0.0220704811303567,
+        "cagr": 0.003243196162509676,
+        "annual_vol": 0.04842678875602251,
+        "sharpe": 0.09142166131973334,
+        "max_drawdown": -0.12103161319375189,
+        "win_rate": 0.024720423778693348
+      }
+    },
+    {
+      "params": {
+        "target_portfolio_vol": 0.15,
+        "dd_kill_switch": 0.12,
+        "strategy_blend": [
+          0.7,
+          0.3
+        ],
+        "max_assets": 8
+      },
+      "score": 0.030905854722857395,
+      "metrics": {
+        "total_return": 0.0220704811303567,
+        "cagr": 0.003243196162509676,
+        "annual_vol": 0.04842678875602251,
+        "sharpe": 0.09142166131973334,
+        "max_drawdown": -0.12103161319375189,
+        "win_rate": 0.024720423778693348
+      }
+    },
+    {
+      "params": {
+        "target_portfolio_vol": 0.15,
+        "dd_kill_switch": 0.08,
+        "strategy_blend": [
+          0.6,
+          0.4
+        ],
+        "max_assets": 8
+      },
+      "score": 0.03058921747879957,
+      "metrics": {
+        "total_return": 0.02266062181494788,
+        "cagr": 0.003329093823318807,
+        "annual_vol": 0.04875759356366732,
+        "sharpe": 0.09290423187834636,
+        "max_drawdown": -0.12463002879909357,
+        "win_rate": 0.025309005297233667
+      }
+    },
+    {
+      "params": {
+        "target_portfolio_vol": 0.15,
+        "dd_kill_switch": 0.12,
+        "strategy_blend": [
+          0.6,
+          0.4
+        ],
+        "max_assets": 8
+      },
+      "score": 0.03058921747879957,
+      "metrics": {
+        "total_return": 0.02266062181494788,
+        "cagr": 0.003329093823318807,
+        "annual_vol": 0.04875759356366732,
+        "sharpe": 0.09290423187834636,
+        "max_drawdown": -0.12463002879909357,
+        "win_rate": 0.025309005297233667
+      }
+    },
+    {
+      "params": {
+        "target_portfolio_vol": 0.12,
+        "dd_kill_switch": 0.08,
+        "strategy_blend": [
+          0.6,
+          0.4
+        ],
+        "max_assets": 3
+      },
+      "score": 0.021704659606697055,
+      "metrics": {
+        "total_return": 0.010465182095292791,
+        "cagr": 0.0015453493217161274,
+        "annual_vol": 0.03459542228601752,
+        "sharpe": 0.0619885533550449,
+        "max_drawdown": -0.08056778749669569,
+        "win_rate": 0.024720423778693348
+      }
+    },
+    {
+      "params": {
+        "target_portfolio_vol": 0.12,
+        "dd_kill_switch": 0.12,
+        "strategy_blend": [
+          0.6,
+          0.4
+        ],
+        "max_assets": 8
+      },
+      "score": 0.0013974329488403367,
+      "metrics": {
+        "total_return": 0.01181796266558477,
+        "cagr": 0.0017441126802968387,
+        "annual_vol": 0.04306557860482032,
+        "sharpe": 0.06222347068868846,
+        "max_drawdown": -0.12165207547969625,
+        "win_rate": 0.025309005297233667
+      }
+    },
+    {
+      "params": {
+        "target_portfolio_vol": 0.18,
+        "dd_kill_switch": 0.08,
+        "strategy_blend": [
+          0.6,
+          0.4
+        ],
+        "max_assets": 8
+      },
+      "score": -0.004694054052236968,
+      "metrics": {
+        "total_return": 0.01317110321900783,
+        "cagr": 0.0019427026424356786,
+        "annual_vol": 0.0522701313112746,
+        "sharpe": 0.06374418717497413,
+        "max_drawdown": -0.1368764824544222,
+        "win_rate": 0.025309005297233667
+      }
+    },
+    {
+      "params": {
+        "target_portfolio_vol": 0.18,
+        "dd_kill_switch": 0.12,
+        "strategy_blend": [
+          0.6,
+          0.4
+        ],
+        "max_assets": 8
+      },
+      "score": -0.004694054052236968,
+      "metrics": {
+        "total_return": 0.01317110321900783,
+        "cagr": 0.0019427026424356786,
+        "annual_vol": 0.0522701313112746,
+        "sharpe": 0.06374418717497413,
+        "max_drawdown": -0.1368764824544222,
+        "win_rate": 0.025309005297233667
+      }
+    },
+    {
+      "params": {
+        "target_portfolio_vol": 0.15,
+        "dd_kill_switch": 0.08,
+        "strategy_blend": [
+          0.6,
+          0.4
+        ],
+        "max_assets": 3
+      },
+      "score": -0.009642390687352717,
+      "metrics": {
+        "total_return": 0.004712324670948842,
+        "cagr": 0.0006975454787583324,
+        "annual_vol": 0.038986235562244675,
+        "sharpe": 0.03750650304889143,
+        "max_drawdown": -0.09429778747248829,
+        "win_rate": 0.024720423778693348
+      }
+    },
+    {
+      "params": {
+        "target_portfolio_vol": 0.18,
+        "dd_kill_switch": 0.08,
+        "strategy_blend": [
+          0.7,
+          0.3
+        ],
+        "max_assets": 8
+      },
+      "score": -0.011254285876990691,
+      "metrics": {
+        "total_return": 0.010450452896893836,
+        "cagr": 0.0015431839212050047,
+        "annual_vol": 0.05217666429950328,
+        "sharpe": 0.056120331276011834,
+        "max_drawdown": -0.13474923430600505,
+        "win_rate": 0.024720423778693348
+      }
+    },
+    {
+      "params": {
+        "target_portfolio_vol": 0.18,
+        "dd_kill_switch": 0.12,
+        "strategy_blend": [
+          0.7,
+          0.3
+        ],
+        "max_assets": 8
+      },
+      "score": -0.011254285876990691,
+      "metrics": {
+        "total_return": 0.010450452896893836,
+        "cagr": 0.0015431839212050047,
+        "annual_vol": 0.05217666429950328,
+        "sharpe": 0.056120331276011834,
+        "max_drawdown": -0.13474923430600505,
+        "win_rate": 0.024720423778693348
+      }
+    },
+    {
+      "params": {
+        "target_portfolio_vol": 0.18,
+        "dd_kill_switch": 0.08,
+        "strategy_blend": [
+          0.8,
+          0.2
+        ],
+        "max_assets": 8
+      },
+      "score": -0.013033020447391824,
+      "metrics": {
+        "total_return": 0.010109238907823448,
+        "cagr": 0.0014930131119172962,
+        "annual_vol": 0.05189125385136059,
+        "sharpe": 0.05516134041019319,
+        "max_drawdown": -0.13638872171517002,
+        "win_rate": 0.025309005297233667
+      }
+    },
+    {
+      "params": {
+        "target_portfolio_vol": 0.18,
+        "dd_kill_switch": 0.12,
+        "strategy_blend": [
+          0.8,
+          0.2
+        ],
+        "max_assets": 8
+      },
+      "score": -0.013033020447391824,
+      "metrics": {
+        "total_return": 0.010109238907823448,
+        "cagr": 0.0014930131119172962,
+        "annual_vol": 0.05189125385136059,
+        "sharpe": 0.05516134041019319,
+        "max_drawdown": -0.13638872171517002,
+        "win_rate": 0.025309005297233667
+      }
+    },
+    {
+      "params": {
+        "target_portfolio_vol": 0.12,
+        "dd_kill_switch": 0.12,
+        "strategy_blend": [
+          0.7,
+          0.3
+        ],
+        "max_assets": 8
+      },
+      "score": -0.017889300015397652,
+      "metrics": {
+        "total_return": 0.006285442461716917,
+        "cagr": 0.0009297871379572165,
+        "annual_vol": 0.04287169244079748,
+        "sharpe": 0.04332802569880176,
+        "max_drawdown": -0.12243465142839882,
+        "win_rate": 0.025309005297233667
+      }
+    },
+    {
+      "params": {
+        "target_portfolio_vol": 0.12,
+        "dd_kill_switch": 0.12,
+        "strategy_blend": [
+          0.8,
+          0.2
+        ],
+        "max_assets": 8
+      },
+      "score": -0.0195544220757432,
+      "metrics": {
+        "total_return": 0.005723023277436345,
+        "cagr": 0.0008467919144017344,
+        "annual_vol": 0.04215078002915335,
+        "sharpe": 0.041353653755645266,
+        "max_drawdown": -0.12181615166277693,
+        "win_rate": 0.026486168334314303
+      }
+    },
+    {
+      "params": {
+        "target_portfolio_vol": 0.12,
+        "dd_kill_switch": 0.08,
+        "strategy_blend": [
+          0.7,
+          0.3
+        ],
+        "max_assets": 3
+      },
+      "score": -0.019633117353760016,
+      "metrics": {
+        "total_return": 0.000846165247981201,
+        "cagr": 0.00012546018136050385,
+        "annual_vol": 0.03417450800973593,
+        "sharpe": 0.020819067890801717,
+        "max_drawdown": -0.08090437048912347,
+        "win_rate": 0.025309005297233667
+      }
+    },
+    {
+      "params": {
+        "target_portfolio_vol": 0.12,
+        "dd_kill_switch": 0.08,
+        "strategy_blend": [
+          0.6,
+          0.4
+        ],
+        "max_assets": 5
+      },
+      "score": -0.02833736842174495,
+      "metrics": {
+        "total_return": -0.00036554920615705644,
+        "cagr": -5.422762966411643e-05,
+        "annual_vol": 0.03668198986608219,
+        "sharpe": 0.016975479062543538,
+        "max_drawdown": -0.09062569496857698,
+        "win_rate": 0.02413184226015303
+      }
+    },
+    {
+      "params": {
+        "target_portfolio_vol": 0.15,
+        "dd_kill_switch": 0.08,
+        "strategy_blend": [
+          0.7,
+          0.3
+        ],
+        "max_assets": 3
+      },
+      "score": -0.033169438362454826,
+      "metrics": {
+        "total_return": -0.0017478553973329092,
+        "cagr": -0.0002594395234181146,
+        "annual_vol": 0.03845514965229152,
+        "sharpe": 0.012611910181972897,
+        "max_drawdown": -0.09156269708885545,
+        "win_rate": 0.024720423778693348
+      }
+    },
+    {
+      "params": {
+        "target_portfolio_vol": 0.18,
+        "dd_kill_switch": 0.08,
+        "strategy_blend": [
+          0.6,
+          0.4
+        ],
+        "max_assets": 3
+      },
+      "score": -0.03707224810803949,
+      "metrics": {
+        "total_return": -0.0015659920653213755,
+        "cagr": -0.00023242696768732696,
+        "annual_vol": 0.04303938716334048,
+        "sharpe": 0.016324078673620353,
+        "max_drawdown": -0.10679265356331968,
+        "win_rate": 0.024720423778693348
+      }
+    },
+    {
+      "params": {
+        "target_portfolio_vol": 0.12,
+        "dd_kill_switch": 0.08,
+        "strategy_blend": [
+          0.8,
+          0.2
+        ],
+        "max_assets": 3
+      },
+      "score": -0.042365181303084025,
+      "metrics": {
+        "total_return": -0.004255796990490057,
+        "cagr": -0.0006323776134907755,
+        "annual_vol": 0.03337950484196491,
+        "sharpe": -0.002202996236151882,
+        "max_drawdown": -0.08032437013386429,
+        "win_rate": 0.024720423778693348
+      }
+    },
+    {
+      "params": {
+        "target_portfolio_vol": 0.12,
+        "dd_kill_switch": 0.08,
+        "strategy_blend": [
+          0.7,
+          0.3
+        ],
+        "max_assets": 5
+      },
+      "score": -0.04316022041391809,
+      "metrics": {
+        "total_return": -0.004302769647017146,
+        "cagr": -0.0006393702104481314,
+        "annual_vol": 0.03621807666425104,
+        "sharpe": 0.0005655419951206575,
+        "max_drawdown": -0.0874515248180775,
+        "win_rate": 0.02413184226015303
+      }
+    },
+    {
+      "params": {
+        "target_portfolio_vol": 0.15,
+        "dd_kill_switch": 0.08,
+        "strategy_blend": [
+          0.6,
+          0.4
+        ],
+        "max_assets": 5
+      },
+      "score": -0.05152724430313557,
+      "metrics": {
+        "total_return": -0.005544175813540053,
+        "cagr": -0.0008242743741471159,
+        "annual_vol": 0.04181785534151649,
+        "sharpe": 0.0013891430995698634,
+        "max_drawdown": -0.10583277480541087,
+        "win_rate": 0.02413184226015303
+      }
+    },
+    {
+      "params": {
+        "target_portfolio_vol": 0.15,
+        "dd_kill_switch": 0.08,
+        "strategy_blend": [
+          0.8,
+          0.2
+        ],
+        "max_assets": 3
+      },
+      "score": -0.05568765839193689,
+      "metrics": {
+        "total_return": -0.007462011471421892,
+        "cagr": -0.0011103177330538117,
+        "annual_vol": 0.03756163577539854,
+        "sharpe": -0.010667773406087088,
+        "max_drawdown": -0.0900397699716996,
+        "win_rate": 0.024720423778693348
+      }
+    },
+    {
+      "params": {
+        "target_portfolio_vol": 0.18,
+        "dd_kill_switch": 0.08,
+        "strategy_blend": [
+          0.7,
+          0.3
+        ],
+        "max_assets": 3
+      },
+      "score": -0.061261248043382927,
+      "metrics": {
+        "total_return": -0.00861003553926687,
+        "cagr": -0.0012817697329582378,
+        "annual_vol": 0.04247923520762675,
+        "sharpe": -0.008744353597590602,
+        "max_drawdown": -0.10503378889158466,
+        "win_rate": 0.024720423778693348
+      }
+    },
+    {
+      "params": {
+        "target_portfolio_vol": 0.15,
+        "dd_kill_switch": 0.08,
+        "strategy_blend": [
+          0.7,
+          0.3
+        ],
+        "max_assets": 5
+      },
+      "score": -0.06443918811468606,
+      "metrics": {
+        "total_return": -0.009413964240860495,
+        "cagr": -0.0014019334000614503,
+        "annual_vol": 0.04130887123861146,
+        "sharpe": -0.013106574208873551,
+        "max_drawdown": -0.10266522781162501,
+        "win_rate": 0.02413184226015303
+      }
+    },
+    {
+      "params": {
+        "target_portfolio_vol": 0.12,
+        "dd_kill_switch": 0.08,
+        "strategy_blend": [
+          0.8,
+          0.2
+        ],
+        "max_assets": 5
+      },
+      "score": -0.06676312018584868,
+      "metrics": {
+        "total_return": -0.00966525127416551,
+        "cagr": -0.0014395104498100553,
+        "annual_vol": 0.0354706444811249,
+        "sharpe": -0.022761223332811886,
+        "max_drawdown": -0.08800379370607359,
+        "win_rate": 0.024720423778693348
+      }
+    },
+    {
+      "params": {
+        "target_portfolio_vol": 0.18,
+        "dd_kill_switch": 0.08,
+        "strategy_blend": [
+          0.6,
+          0.4
+        ],
+        "max_assets": 5
+      },
+      "score": -0.07483524371015428,
+      "metrics": {
+        "total_return": -0.012015321615142738,
+        "cagr": -0.0017913297559768449,
+        "annual_vol": 0.046383807305509846,
+        "sharpe": -0.015166450162161912,
+        "max_drawdown": -0.11933758709598474,
+        "win_rate": 0.02413184226015303
+      }
+    },
+    {
+      "params": {
+        "target_portfolio_vol": 0.18,
+        "dd_kill_switch": 0.08,
+        "strategy_blend": [
+          0.8,
+          0.2
+        ],
+        "max_assets": 3
+      },
+      "score": -0.08215873698752263,
+      "metrics": {
+        "total_return": -0.014509746745719698,
+        "cagr": -0.002165540427605306,
+        "annual_vol": 0.04149157708627462,
+        "sharpe": -0.03130166523654504,
+        "max_drawdown": -0.10171414350195518,
+        "win_rate": 0.02413184226015303
+      }
+    },
+    {
+      "params": {
+        "target_portfolio_vol": 0.15,
+        "dd_kill_switch": 0.08,
+        "strategy_blend": [
+          0.8,
+          0.2
+        ],
+        "max_assets": 5
+      },
+      "score": -0.0847788223884892,
+      "metrics": {
+        "total_return": -0.014567063837248706,
+        "cagr": -0.0021741485459224608,
+        "annual_vol": 0.04050202036427624,
+        "sharpe": -0.03328917314194933,
+        "max_drawdown": -0.10297929849307974,
+        "win_rate": 0.024720423778693348
+      }
+    },
+    {
+      "params": {
+        "target_portfolio_vol": 0.18,
+        "dd_kill_switch": 0.12,
+        "strategy_blend": [
+          0.6,
+          0.4
+        ],
+        "max_assets": 5
+      },
+      "score": -0.09532429799166409,
+      "metrics": {
+        "total_return": -0.017589394098945887,
+        "cagr": -0.002628659834826963,
+        "annual_vol": 0.04643462178844777,
+        "sharpe": -0.03317121686781933,
+        "max_drawdown": -0.12430616224768953,
+        "win_rate": 0.02413184226015303
+      }
+    },
+    {
+      "params": {
+        "target_portfolio_vol": 0.18,
+        "dd_kill_switch": 0.12,
+        "strategy_blend": [
+          0.6,
+          0.4
+        ],
+        "max_assets": 3
+      },
+      "score": -0.09673994705685515,
+      "metrics": {
+        "total_return": -0.016877379138154902,
+        "cagr": -0.0025214767813944716,
+        "annual_vol": 0.04327604624981582,
+        "sharpe": -0.03649477332642161,
+        "max_drawdown": -0.12049034746086706,
+        "win_rate": 0.024720423778693348
+      }
+    },
+    {
+      "params": {
+        "target_portfolio_vol": 0.15,
+        "dd_kill_switch": 0.12,
+        "strategy_blend": [
+          0.6,
+          0.4
+        ],
+        "max_assets": 5
+      },
+      "score": -0.11998733249840993,
+      "metrics": {
+        "total_return": -0.0226363106344436,
+        "cagr": -0.0033902988644916032,
+        "annual_vol": 0.042112235216923026,
+        "sharpe": -0.059386729068329924,
+        "max_drawdown": -0.12120120686016,
+        "win_rate": 0.02413184226015303
+      }
+    },
+    {
+      "params": {
+        "target_portfolio_vol": 0.18,
+        "dd_kill_switch": 0.12,
+        "strategy_blend": [
+          0.7,
+          0.3
+        ],
+        "max_assets": 3
+      },
+      "score": -0.14264718890078557,
+      "metrics": {
+        "total_return": -0.02919820097762238,
+        "cagr": -0.0043855898784573855,
+        "annual_vol": 0.04288458032344285,
+        "sharpe": -0.08083742632208804,
+        "max_drawdown": -0.12361952515739505,
+        "win_rate": 0.025309005297233667
+      }
+    },
+    {
+      "params": {
+        "target_portfolio_vol": 0.18,
+        "dd_kill_switch": 0.08,
+        "strategy_blend": [
+          0.7,
+          0.3
+        ],
+        "max_assets": 5
+      },
+      "score": -0.15708078999469546,
+      "metrics": {
+        "total_return": -0.028030859918699136,
+        "cagr": -0.004208112399074593,
+        "annual_vol": 0.03176883936860263,
+        "sharpe": -0.1168295858513583,
+        "max_drawdown": -0.08050240828667432,
+        "win_rate": 0.017657445556209534
+      }
+    },
+    {
+      "params": {
+        "target_portfolio_vol": 0.18,
+        "dd_kill_switch": 0.08,
+        "strategy_blend": [
+          0.8,
+          0.2
+        ],
+        "max_assets": 5
+      },
+      "score": -0.16481369920784056,
+      "metrics": {
+        "total_return": -0.02932480197777043,
+        "cagr": -0.004404848669399275,
+        "annual_vol": 0.03163108428573704,
+        "sharpe": -0.12371680136604189,
+        "max_drawdown": -0.0821937956835973,
+        "win_rate": 0.0164802825191289
+      }
+    },
+    {
+      "params": {
+        "target_portfolio_vol": 0.15,
+        "dd_kill_switch": 0.12,
+        "strategy_blend": [
+          0.7,
+          0.3
+        ],
+        "max_assets": 5
+      },
+      "score": -0.1690983919813309,
+      "metrics": {
+        "total_return": -0.035286311172252005,
+        "cagr": -0.0053141563854123275,
+        "annual_vol": 0.04189087070185247,
+        "sharpe": -0.10604738325589677,
+        "max_drawdown": -0.12610201745086824,
+        "win_rate": 0.024720423778693348
+      }
+    },
+    {
+      "params": {
+        "target_portfolio_vol": 0.18,
+        "dd_kill_switch": 0.12,
+        "strategy_blend": [
+          0.8,
+          0.2
+        ],
+        "max_assets": 3
+      },
+      "score": -0.1735057975698162,
+      "metrics": {
+        "total_return": -0.03706673658919635,
+        "cagr": -0.005586652311038942,
+        "annual_vol": 0.04195036562647888,
+        "sharpe": -0.11236824619224972,
+        "max_drawdown": -0.12227510275513298,
+        "win_rate": 0.024720423778693348
+      }
+    },
+    {
+      "params": {
+        "target_portfolio_vol": 0.15,
+        "dd_kill_switch": 0.12,
+        "strategy_blend": [
+          0.8,
+          0.2
+        ],
+        "max_assets": 5
+      },
+      "score": -0.19696172718189758,
+      "metrics": {
+        "total_return": -0.041767340037710765,
+        "cagr": -0.006308151936376349,
+        "annual_vol": 0.04112970600803689,
+        "sharpe": -0.13309213306892653,
+        "max_drawdown": -0.1277391882259421,
+        "win_rate": 0.025309005297233667
+      }
+    },
+    {
+      "params": {
+        "target_portfolio_vol": 0.18,
+        "dd_kill_switch": 0.12,
+        "strategy_blend": [
+          0.7,
+          0.3
+        ],
+        "max_assets": 5
+      },
+      "score": -0.4289704755167787,
+      "metrics": {
+        "total_return": -0.0999763341911486,
+        "cagr": -0.015502026626389775,
+        "annual_vol": 0.04156756686915604,
+        "sharpe": -0.35468851484003094,
+        "max_drawdown": -0.1485639213534955,
+        "win_rate": 0.018246027074749854
+      }
+    },
+    {
+      "params": {
+        "target_portfolio_vol": 0.18,
+        "dd_kill_switch": 0.12,
+        "strategy_blend": [
+          0.8,
+          0.2
+        ],
+        "max_assets": 5
+      },
+      "score": -0.44970119261908836,
+      "metrics": {
+        "total_return": -0.10395654653248798,
+        "cagr": -0.01614901076335018,
+        "annual_vol": 0.04128608414687625,
+        "sharpe": -0.37332087642538286,
+        "max_drawdown": -0.152760632387411,
+        "win_rate": 0.017068864037669218
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "run_time": "2026-03-27T15:49:09",
+    "mode": "all",
+    "return_code": 0,
+    "output_dir": "d:\\My_Cursor_Project\\qlib\\examples\\personal_quant_tool\\output_cn_test",
+    "total_return": 0.0220704811303567,
+    "cagr": 0.003243196162509676,
+    "sharpe": 0.09142166131973334,
+    "max_drawdown": -0.12103161319375189
+  },
+  {
+    "run_time": "2026-03-27T15:51:23",
+    "mode": "walkforward",
+    "return_code": 0,
+    "output_dir": "d:\\My_Cursor_Project\\qlib\\examples\\personal_quant_tool\\output_cn_test",
+    "total_return": 0.0220704811303567,
+    "cagr": 0.003243196162509676,
+    "sharpe": 0.09142166131973334,
+    "max_drawdown": -0.12103161319375189
+  },
+  {
+    "run_time": "2026-03-27T16:19:32",
+    "mode": "all",
+    "return_code": 0,
+    "output_dir": "d:\\My_Cursor_Project\\qlib\\examples\\personal_quant_tool\\output_cn_test",
+    "total_return": 0.010450452896893836,
+    "cagr": 0.0015431839212050047,
+    "sharpe": 0.056120331276011834,
+    "max_drawdown": -0.13474923430600505
+  },
+  {
+    "run_time": "2026-03-31T12:13:30",
+    "mode": "all",
+    "return_code": 0,
+    "output_dir": "d:\\My_Cursor_Project\\qlib\\examples\\personal_quant_tool\\output_cn_test",
+    "total_return": 0.010450452896893836,
+    "cagr": 0.0015431839212050047,
+    "sharpe": 0.056120331276011834,
+    "max_drawdown": -0.13474923430600505
+  },
+  {
+    "run_time": "2026-03-31T12:32:05",
+    "mode": "all",
+    "return_code": 0,
+    "output_dir": "d:\\My_Cursor_Project\\qlib\\examples\\personal_quant_tool\\output_cn_test",
+    "total_return": 0.010450452896893836,
+    "cagr": 0.0015431839212050047,
+    "sharpe": 0.056120331276011834,
+    "max_drawdown": -0.13474923430600505
+  }
+]

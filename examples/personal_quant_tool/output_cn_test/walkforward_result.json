@@ -1,0 +1,128 @@
+{
+  "folds": [
+    {
+      "train_period": "2018-2020",
+      "test_period": "2021-2021",
+      "best_params": {
+        "target_portfolio_vol": 0.12,
+        "dd_kill_switch": 0.12,
+        "strategy_blend": [
+          0.6,
+          0.4
+        ],
+        "max_assets": 5
+      },
+      "train_best_metrics": {
+        "total_return": 0.297885002168343,
+        "cagr": 0.09418249241516241,
+        "annual_vol": 0.10900223295556155,
+        "sharpe": 0.8803537516665806,
+        "max_drawdown": -0.11867200914913911,
+        "win_rate": 0.23150684931506849
+      },
+      "test_metrics": {
+        "total_return": 0.0,
+        "cagr": 0.0,
+        "annual_vol": 0.0,
+        "sharpe": 0.0,
+        "max_drawdown": 0.0,
+        "win_rate": 0.0
+      }
+    },
+    {
+      "train_period": "2019-2021",
+      "test_period": "2022-2022",
+      "best_params": {
+        "target_portfolio_vol": 0.12,
+        "dd_kill_switch": 0.12,
+        "strategy_blend": [
+          0.8,
+          0.2
+        ],
+        "max_assets": 3
+      },
+      "train_best_metrics": {
+        "total_return": 0.14138278742470622,
+        "cagr": 0.046708150584440444,
+        "annual_vol": 0.0836263586702156,
+        "sharpe": 0.5876525244342043,
+        "max_drawdown": -0.10175938385300165,
+        "win_rate": 0.1958904109589041
+      },
+      "test_metrics": {
+        "total_return": 0.0,
+        "cagr": 0.0,
+        "annual_vol": 0.0,
+        "sharpe": 0.0,
+        "max_drawdown": 0.0,
+        "win_rate": 0.0
+      }
+    },
+    {
+      "train_period": "2020-2022",
+      "test_period": "2023-2023",
+      "best_params": {
+        "target_portfolio_vol": 0.18,
+        "dd_kill_switch": 0.08,
+        "strategy_blend": [
+          0.8,
+          0.2
+        ],
+        "max_assets": 5
+      },
+      "train_best_metrics": {
+        "total_return": 0.056064142068744216,
+        "cagr": 0.01906171823334213,
+        "annual_vol": 0.07367212228902528,
+        "sharpe": 0.2930000844290934,
+        "max_drawdown": -0.08373965476206335,
+        "win_rate": 0.04120879120879121
+      },
+      "test_metrics": {
+        "total_return": 0.0,
+        "cagr": 0.0,
+        "annual_vol": 0.0,
+        "sharpe": 0.0,
+        "max_drawdown": 0.0,
+        "win_rate": 0.0
+      }
+    },
+    {
+      "train_period": "2021-2023",
+      "test_period": "2024-2024",
+      "best_params": {
+        "target_portfolio_vol": 0.12,
+        "dd_kill_switch": 0.12,
+        "strategy_blend": [
+          0.6,
+          0.4
+        ],
+        "max_assets": 8
+      },
+      "train_best_metrics": {
+        "total_return": -0.03520618646255991,
+        "cagr": -0.012346665296280812,
+        "annual_vol": 0.03942441758834312,
+        "sharpe": -0.2954843328745043,
+        "max_drawdown": -0.08213192469105424,
+        "win_rate": 0.05639614855570839
+      },
+      "test_metrics": {
+        "total_return": -0.04064451368795319,
+        "cagr": -0.042288025850722444,
+        "annual_vol": 0.03036368193354052,
+        "sharpe": -1.4076960487558556,
+        "max_drawdown": -0.047153552345101546,
+        "win_rate": 0.03305785123966942
+      }
+    }
+  ],
+  "aggregate_metrics": {
+    "total_return": -0.04064451368795319,
+    "cagr": -0.010732889322491834,
+    "annual_vol": 0.015195251545737686,
+    "sharpe": -0.702501118557945,
+    "max_drawdown": -0.047153552345101546,
+    "win_rate": 0.008255933952528379
+  }
+}
